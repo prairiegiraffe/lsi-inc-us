@@ -1,0 +1,57 @@
+.elementor-kit-44468{--e-global-color-primary:#101010;--e-global-color-secondary:#383838;--e-global-color-text:#454545;--e-global-color-accent:#61CE70;--e-global-color-5ea83444:#213DFE;--e-global-color-4b850d4f:#F77620;--e-global-color-6bb1c69:#DA6FDC;--e-global-color-70dd7c0:#968264;--e-global-color-7a307102:#000;--e-global-color-751e23fe:#FFF;--e-global-typography-primary-font-family:"Texta";--e-global-typography-primary-font-weight:bold;--e-global-typography-primary-text-transform:capitalize;--e-global-typography-secondary-font-family:"Texta";--e-global-typography-secondary-font-weight:900;--e-global-typography-secondary-text-transform:capitalize;--e-global-typography-text-font-family:"Texta";--e-global-typography-text-font-weight:500;--e-global-typography-accent-font-family:"Texta";--e-global-typography-accent-font-weight:300;}.elementor-kit-44468 e-page-transition{background-color:#FFBC7D;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1140px;}.e-con{--container-max-width:1140px;}{}h1.entry-title{display:var(--page-title-display);}@media(max-width:1024px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:1024px;}.e-con{--container-max-width:1024px;}}@media(max-width:767px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:767px;}.e-con{--container-max-width:767px;}}/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Texta';
+	font-style: normal;
+	font-weight: 500;
+	font-display: auto;
+	src: url('../../2019/10/Texta-Medium-webfont.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Texta';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: url('../../2019/10/TextaAlt-Medium-webfont.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Texta';
+	font-style: normal;
+	font-weight: bold;
+	font-display: auto;
+	src: url('../../2019/10/TextaAlt-Black-webfont.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Texta';
+	font-style: normal;
+	font-weight: 400;
+	font-display: auto;
+	src: url('../../2019/10/Texta-Regular-webfont.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Texta';
+	font-style: normal;
+	font-weight: 100;
+	font-display: auto;
+	src: url('../../2019/10/Texta-Thin-webfont.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Texta';
+	font-style: normal;
+	font-weight: 900;
+	font-display: auto;
+	src: url('../../2019/10/Texta-Bold-webfont.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Texta';
+	font-style: normal;
+	font-weight: bold;
+	font-display: auto;
+	src: url('../../2019/10/Texta-Black-webfont.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Texta';
+	font-style: normal;
+	font-weight: bold;
+	font-display: auto;
+	src: url('../../2019/10/Texta-Heavy-webfont.ttf') format('truetype');
+}
+/* End Custom Fonts CSS */
